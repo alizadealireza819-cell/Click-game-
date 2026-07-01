@@ -1,0 +1,6 @@
+{
+  "name": "Clicker Game",
+  "description": "An addictive and beautiful sci-fi energy core clicker game with upgrades, auto-clickers, and powerful temporary boosts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
